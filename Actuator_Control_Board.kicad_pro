@@ -257,7 +257,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "Licenta.kicad_pro",
+    "filename": "Actuator_Control_Board.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -425,15 +425,20 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "Licenta.kicad_sch",
-        "name": "Licenta",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "filename": "Actuator_Control_Board.kicad_sch",
+        "name": "Actuator_Control_Board",
+        "uuid": "0d668ed8-5d19-4fec-8aa6-18cb50861fe5"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#FLG1-3,#PWR1-15,C1-3,J1-10,U1",
     "variants": []
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "0d668ed8-5d19-4fec-8aa6-18cb50861fe5",
+      "Actuator_Control_Board"
+    ]
+  ],
   "text_variables": {},
   "tuning_profiles": {
     "meta": {
